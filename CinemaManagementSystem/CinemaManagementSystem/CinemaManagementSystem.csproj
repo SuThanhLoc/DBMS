@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CinemaManagementSystem</RootNamespace>
+    <AssemblyName>CinemaManagementSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Controllers\PhimController.cs" />
+    <Compile Include="Controllers\PhongController.cs" />
+    <Compile Include="Controllers\SuatChieuController.cs" />
+    <Compile Include="Controllers\TaiKhoanController.cs" />
+    <Compile Include="Controllers\VeController.cs" />
+    <Compile Include="DAL\PhimDAL.cs" />
+    <Compile Include="DAL\PhongDAL.cs" />
+    <Compile Include="DAL\SuatChieuDAL.cs" />
+    <Compile Include="DAL\TaiKhoanDAL.cs" />
+    <Compile Include="DAL\VeDAL.cs" />
+    <Compile Include="SessionContext.cs" />
+    <Compile Include="Models\LichSuPhim.cs" />
+    <Compile Include="Models\LichSuPhong.cs" />
+    <Compile Include="Models\LichSuSuatChieu.cs" />
+    <Compile Include="Models\Phim.cs" />
+    <Compile Include="Models\Phong.cs" />
+    <Compile Include="Models\SuatChieu.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Views\LichChieuTheoPhimForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\LichChieuTheoPhimForm.Designer.cs">
+      <DependentUpon>LichChieuTheoPhimForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LichChieuTheoPhongForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\LichChieuTheoPhongForm.Designer.cs">
+      <DependentUpon>LichChieuTheoPhongForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LichChieuTheoThoiGianForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\LichChieuTheoThoiGianForm.Designer.cs">
+      <DependentUpon>LichChieuTheoThoiGianForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LichSuPhimForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\LichSuPhimForm.Designer.cs">
+      <DependentUpon>LichSuPhimForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LichSuPhongForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\LichSuPhongForm.Designer.cs">
+      <DependentUpon>LichSuPhongForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\LichSuSuatChieuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\LichSuSuatChieuForm.Designer.cs">
+      <DependentUpon>LichSuSuatChieuForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\MuaVeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\MuaVeForm.Designer.cs">
+      <DependentUpon>MuaVeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\PhongTrongTheoThoiGianForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\PhongTrongTheoThoiGianForm.Designer.cs">
+      <DependentUpon>PhongTrongTheoThoiGianForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLyPhim.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLyPhim.Designer.cs">
+      <DependentUpon>UcQuanLyPhim.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLyPhong.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLyPhong.Designer.cs">
+      <DependentUpon>UcQuanLyPhong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLySuatChieu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLySuatChieu.Designer.cs">
+      <DependentUpon>UcQuanLySuatChieu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserControls\UcLogin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserControls\UcLogin.Designer.cs">
+      <DependentUpon>UcLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLyTaiKhoan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLyTaiKhoan.Designer.cs">
+      <DependentUpon>UcQuanLyTaiKhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLyVe.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserControls\UcQuanLyVe.Designer.cs">
+      <DependentUpon>UcQuanLyVe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserControls\UcTrangChu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserControls\UcTrangChu.Designer.cs">
+      <DependentUpon>UcTrangChu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserControls\UcSuatChieu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserControls\UcSuatChieu.Designer.cs">
+      <DependentUpon>UcSuatChieu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\UserControls\UcVe.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\UserControls\UcVe.Designer.cs">
+      <DependentUpon>UcVe.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Views\LichChieuTheoPhimForm.resx">
+      <DependentUpon>LichChieuTheoPhimForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\LichChieuTheoPhongForm.resx">
+      <DependentUpon>LichChieuTheoPhongForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\LichChieuTheoThoiGianForm.resx">
+      <DependentUpon>LichChieuTheoThoiGianForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\LichSuPhimForm.resx">
+      <DependentUpon>LichSuPhimForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\LichSuSuatChieuForm.resx">
+      <DependentUpon>LichSuSuatChieuForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\LichSuPhongForm.resx">
+      <DependentUpon>LichSuPhongForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\MuaVeForm.resx">
+      <DependentUpon>MuaVeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\PhongTrongTheoThoiGianForm.resx">
+      <DependentUpon>PhongTrongTheoThoiGianForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserControls\UcQuanLyPhim.resx">
+      <DependentUpon>UcQuanLyPhim.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserControls\UcQuanLyPhong.resx">
+      <DependentUpon>UcQuanLyPhong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserControls\UcQuanLySuatChieu.resx">
+      <DependentUpon>UcQuanLySuatChieu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserControls\UcLogin.resx">
+      <DependentUpon>UcLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserControls\UcQuanLyTaiKhoan.resx">
+      <DependentUpon>UcQuanLyTaiKhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserControls\UcQuanLyVe.resx">
+      <DependentUpon>UcQuanLyVe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserControls\UcTrangChu.resx">
+      <DependentUpon>UcTrangChu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserControls\UcSuatChieu.resx">
+      <DependentUpon>UcSuatChieu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\UserControls\UcVe.resx">
+      <DependentUpon>UcVe.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,966 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CinemaManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\lichchieutheophongform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\lichchieutheophongform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Controllers\\PhimController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Controllers\\PhimController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\usercontrols\\ucquanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\usercontrols\\ucquanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\PhimDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\DAL\\PhimDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\PhongDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\DAL\\PhongDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\usercontrols\\ucquanlyphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\usercontrols\\ucquanlyphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\usercontrols\\ucquanlytaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\usercontrols\\ucquanlytaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\usercontrols\\ucquanlysuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\usercontrols\\ucquanlysuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\TaiKhoanDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\DAL\\TaiKhoanDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Controllers\\TaiKhoanController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Controllers\\TaiKhoanController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\usercontrols\\uctrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\usercontrols\\uctrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\usercontrols\\ucquanlyve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\usercontrols\\ucquanlyve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\usercontrols\\ucsuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\usercontrols\\ucsuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\usercontrols\\uclogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\usercontrols\\uclogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\usercontrols\\ucve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\usercontrols\\ucve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Controllers\\SuatChieuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Controllers\\SuatChieuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\muaveform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\muaveform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\SuatChieuDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\DAL\\SuatChieuDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcVe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcVe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\SuatChieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Models\\SuatChieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\SessionContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\SessionContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\VeDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\DAL\\VeDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\LichSuSuatChieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Models\\LichSuSuatChieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\Phim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Models\\Phim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\LichSuPhong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Models\\LichSuPhong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\LichSuPhim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Models\\LichSuPhim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\Phong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Models\\Phong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\lichchieutheophimform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\lichchieutheophimform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\lichchieutheophongform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\lichchieutheophongform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\lichchieutheothoigianform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\lichchieutheothoigianform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\lichsuphimform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\lichsuphimform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\lichsuphongform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\lichsuphongform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\lichsusuatchieuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\lichsusuatchieuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\cinemamanagementsystem\\views\\phongtrongtheothoigianform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:cinemamanagementsystem\\views\\phongtrongtheothoigianform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhimForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\LichSuPhimForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhongForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\LichSuPhongForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MuaVeForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECFFF07-D076-4528-8CC8-884AC4D8C3D1}|CinemaManagementSystem\\CinemaManagementSystem.csproj|solutionrelative:CinemaManagementSystem\\Views\\MuaVeForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MainForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\MainForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MainForm.cs [Design]",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T16:27:29.809Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LichChieuTheoPhongForm.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhongForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichChieuTheoPhongForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhongForm.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichChieuTheoPhongForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T16:25:38.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LichChieuTheoPhimForm.resx",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.resx",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.resx",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.resx",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-27T16:25:37.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LichChieuTheoPhimForm.Designer.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.Designer.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.Designer.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.Designer.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T16:25:36.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PhongTrongTheoThoiGianForm.resx",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.resx",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.resx",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.resx",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-27T16:25:01.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhongTrongTheoThoiGianForm.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAvwDEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:14:11.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LichChieuTheoPhimForm.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:37:39.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PhimController.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Controllers\\PhimController.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Controllers\\PhimController.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Controllers\\PhimController.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Controllers\\PhimController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T16:19:02.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UcQuanLyPhim.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAuwL0AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T03:32:19.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UcQuanLyPhong.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwFMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:59:59.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UcQuanLyPhim.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:42:53.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PhimDAL.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\PhimDAL.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\DAL\\PhimDAL.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\PhimDAL.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\DAL\\PhimDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:24:47.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PhongDAL.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\PhongDAL.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\DAL\\PhongDAL.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\PhongDAL.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\DAL\\PhongDAL.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:25:44.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UcQuanLyPhong.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:32:23.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UcQuanLyTaiKhoan.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwFkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T01:44:24.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UcQuanLyTaiKhoan.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:53:35.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UcQuanLySuatChieu.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs",
+              "ViewState": "AgIAAGoBAAAAAAAAAAASwJQBAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:30:46.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UcQuanLySuatChieu.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:59:21.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TaiKhoanDAL.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\TaiKhoanDAL.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\DAL\\TaiKhoanDAL.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\TaiKhoanDAL.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\DAL\\TaiKhoanDAL.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwEoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:52:32.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TaiKhoanController.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Controllers\\TaiKhoanController.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Controllers\\TaiKhoanController.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Controllers\\TaiKhoanController.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Controllers\\TaiKhoanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:54:48.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UcTrangChu.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:31:26.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UcQuanLyVe.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:56:50.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UcSuatChieu.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:16:23.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UcLogin.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:53:32.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UcVe.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcVe.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcVe.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcVe.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcVe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:18:21.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SuatChieuController.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Controllers\\SuatChieuController.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Controllers\\SuatChieuController.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Controllers\\SuatChieuController.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Controllers\\SuatChieuController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwEkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:29:00.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UcQuanLySuatChieu.Designer.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.Designer.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.Designer.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.Designer.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLySuatChieu.Designer.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAnwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:42:24.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UcSuatChieu.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcSuatChieu.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAIwGwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:30:55.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MuaVeForm.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MuaVeForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\MuaVeForm.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MuaVeForm.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MuaVeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:57:53.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UcQuanLyPhim.Designer.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.Designer.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.Designer.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.Designer.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyPhim.Designer.cs",
+              "ViewState": "AgIAALMBAAAAAAAAAAAIwMMBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T01:07:17.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UcTrangChu.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcTrangChu.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAIwDcAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:35:03.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SuatChieuDAL.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\SuatChieuDAL.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\DAL\\SuatChieuDAL.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\SuatChieuDAL.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\DAL\\SuatChieuDAL.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAcwOgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:27:35.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UcVe.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcVe.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcVe.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcVe.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcVe.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAWwDYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:31:50.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SuatChieu.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\SuatChieu.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Models\\SuatChieu.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\SuatChieu.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Models\\SuatChieu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:26:51.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UcLogin.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcLogin.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBwAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:54:33.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SessionContext.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\SessionContext.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\SessionContext.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\SessionContext.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\SessionContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:59:57.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Program.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Program.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:58:16.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "VeDAL.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\VeDAL.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\DAL\\VeDAL.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\DAL\\VeDAL.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\DAL\\VeDAL.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:29:00.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LichSuSuatChieu.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\LichSuSuatChieu.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Models\\LichSuSuatChieu.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\LichSuSuatChieu.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Models\\LichSuSuatChieu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:41:00.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Phim.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\Phim.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Models\\Phim.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\Phim.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Models\\Phim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:14:57.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LichSuPhong.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\LichSuPhong.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Models\\LichSuPhong.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\LichSuPhong.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Models\\LichSuPhong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:15:07.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LichSuPhim.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\LichSuPhim.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Models\\LichSuPhim.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\LichSuPhim.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Models\\LichSuPhim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:15:09.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Phong.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\Phong.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Models\\Phong.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Models\\Phong.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Models\\Phong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:14:53.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MainForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\MainForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MainForm.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\MainForm.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:24:21.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "LichChieuTheoPhimForm.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs [Design]",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichChieuTheoPhimForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:42:45.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "LichChieuTheoPhongForm.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhongForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichChieuTheoPhongForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoPhongForm.cs [Design]",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichChieuTheoPhongForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:03:05.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LichChieuTheoThoiGianForm.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:54:02.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "LichSuPhimForm.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhimForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichSuPhimForm.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhimForm.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhimForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:54:07.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "LichSuPhongForm.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhongForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichSuPhongForm.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhongForm.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhongForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:39:04.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LichSuSuatChieuForm.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs",
+              "ToolTip": "D:\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs [Design]",
+              "RelativeToolTip": "..\\NAM_III\\HeQuanTri_csdl\\PROJECT\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:39:39.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "PhongTrongTheoThoiGianForm.cs [Design]",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs [Design]",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\PhongTrongTheoThoiGianForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T06:37:51.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\App.config",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\App.config",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\App.config",
+              "RelativeToolTip": "CinemaManagementSystem\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-24T19:00:08.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\packages.config",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\packages.config",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\packages.config",
+              "RelativeToolTip": "CinemaManagementSystem\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-24T19:00:06.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UcQuanLyVe.Designer.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.Designer.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.Designer.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.Designer.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.Designer.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAswM8AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T16:59:42.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "UcQuanLyVe.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\UserControls\\UcQuanLyVe.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwCEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T04:24:23.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "LichChieuTheoThoiGianForm.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichChieuTheoThoiGianForm.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAvwEkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:15:29.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "LichSuPhimForm.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhimForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichSuPhimForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhimForm.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichSuPhimForm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAvwCEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:28:07.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LichSuPhongForm.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhongForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichSuPhongForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuPhongForm.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichSuPhongForm.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAvwCIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:39:08.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "LichSuSuatChieuForm.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\LichSuSuatChieuForm.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAvwGAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:27:52.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "MuaVeForm.cs",
+              "DocumentMoniker": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MuaVeForm.cs",
+              "RelativeDocumentMoniker": "CinemaManagementSystem\\Views\\MuaVeForm.cs",
+              "ToolTip": "D:\\CinemaManagementSystem\\CinemaManagementSystem\\Views\\MuaVeForm.cs",
+              "RelativeToolTip": "CinemaManagementSystem\\Views\\MuaVeForm.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAvwDgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:33:47.693Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
